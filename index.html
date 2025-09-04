@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Math Tutor</title>
+  <i class="fa-solid fa-graduation-cap"></i>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://kit.fontawesome.com/e13eef0e0c.js" crossorigin="anonymous"></script>
+  <script>
+    window.MathJax = {
+    tex: {
+        inlineMath: [["$", "$"], ["\\(", "\\)"]],
+        displayMath: [["$$", "$$"], ["\\[", "\\]"]],
+        processEscapes: true
+    },
+    svg: {
+        fontCache: "global"
+    }
+    };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <div class="outerBox">
+        <h1>AI Math Tutor</h1>
+
+        <div class="search-box">
+            <input id="query" type="text" placeholder="Chat with the tutor...">
+            <button class="solve" onclick="solveQuestion()">Send</button>
+        </div>
+
+        <h5>Stuck on a math problem? Get some help with the power of AI</h5>
+    </div>
+  <div id="answer" class="output hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
